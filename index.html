@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swetta Bhaskar | Product Strategy & AI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --bg-light: #f8f9fa;
+            --text-dark: #333;
+            --text-light: #666;
+            --white: #ffffff;
+            --border: #e1e4e8;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: var(--white);
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: var(--white);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .nav-logo {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 4rem 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p.subtitle {
+            font-size: 1.2rem;
+            color: #bdc3c7;
+            margin-top: 10px;
+        }
+
+        header .contact-info {
+            margin-top: 20px;
+            font-size: 0.9rem;
+        }
+
+        header .contact-info a {
+            color: var(--accent);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Common Section Styles */
+        section {
+            padding: 4rem 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: var(--accent);
+            margin-top: 8px;
+        }
+
+        /* About & Skills */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 2rem;
+        }
+
+        .skill-card {
+            background: var(--bg-light);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .skill-card h3 {
+            margin-top: 0;
+            color: var(--accent);
+            font-size: 1.1rem;
+        }
+
+        /* Experience */
+        .job {
+            margin-bottom: 3rem;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .job-title {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .company {
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .date {
+            font-style: italic;
+            color: var(--text-light);
+        }
+
+        .job ul {
+            padding-left: 20px;
+        }
+
+        .job li {
+            margin-bottom: 8px;
+        }
+
+        /* Think Tank / Project */
+        .project-highlight {
+            background: #f0f8ff;
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 5px solid var(--accent);
+        }
+
+        .stat-grid {
+            display: flex;
+            gap: 20px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: var(--white);
+            padding: 15px;
+            flex: 1;
+            min-width: 200px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border-radius: 6px;
+        }
+
+        .stat-box strong {
+            display: block;
+            color: var(--accent);
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 4rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .nav-container {
+                flex-direction: column;
+            }
+            .nav-links {
+                margin-top: 15px;
+            }
+            .nav-links a {
+                margin: 0 10px;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Swetta Bhaskar</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#think-tank">Think Tank</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1>Swetta Bhaskar</h1>
+        <p class="subtitle">Product | Strategy | Platform & Growth | [cite_start]AI-Driven Experiences [cite: 1, 2]</p>
+        <div class="contact-info">
+            <span>Austin, TX</span> |
+            <a href="mailto:er.shwetabhaskar@gmail.com">er.shwetabhaskar@gmail.com</a> |
+            [cite_start]<a href="https://linkedin.com/in/swettabhaskar">LinkedIn</a> [cite: 3]
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            [cite_start]I am a Senior Product Manager scaling enterprise SaaS products across fintech, payroll, and digital onboarding platforms[cite: 5]. 
+            [cite_start]I have led GenAI-powered self-service intake and onboarding initiatives that increased conversion, retention, and operational efficiency[cite: 7]. 
+            [cite_start]Currently, I leverage strong product judgment and data-driven prioritization to translate complex customer problems into actionable roadmaps[cite: 8].
+        </p>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Product Strategy</h3>
+                [cite_start]<p>Prioritization, Backlog Grooming, Business Case Analysis, Roadmap Development[cite: 10].</p>
+            </div>
+            <div class="skill-card">
+                <h3>Technical & Analytics</h3>
+                [cite_start]<p>SQL, Adobe & Google Analytics, Azure, AWS, API Integrations, Scalable Architecture[cite: 10, 12].</p>
+            </div>
+            <div class="skill-card">
+                <h3>Industry Expertise</h3>
+                [cite_start]<p>Fintech, Payroll, Consumer Finance, SaaS, Retail, B2B, B2C, GenAI[cite: 12].</p>
+            </div>
+            <div class="skill-card">
+                <h3>Education & Certs</h3>
+                [cite_start]<p>MS Computer Science (UT Austin) [cite: 53][cite_start], Certified Scrum Product Owner (CSPO)[cite: 55].</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Senior Product Manager</div>
+                    <div class="company">Fidelity Investments</div>
+                </div>
+                <div class="date">May 2023 - Present</div>
+            </div>
+            <ul>
+                [cite_start]<li>Owned product strategy and roadmap for a GenAI-powered onboarding and intake platform, improving data accuracy through ML validation[cite: 16].</li>
+                [cite_start]<li>Positioned the roadmap to double client intake YoY, supporting approximately $700M in potential AUM growth[cite: 18].</li>
+                [cite_start]<li>Repositioned onboarding from a linear flow into a scalable platform capability, prioritizing GenAI-assisted intake over manual reviews[cite: 19].</li>
+                [cite_start]<li>Launched self-service capabilities reducing call-center volume by 5% and lowering support costs[cite: 20].</li>
+                [cite_start]<li>Delivered a 12% retention uplift and 5-point NPS improvement within six months[cite: 21].</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Product Manager</div>
+                    <div class="company">Fidelity Investments</div>
+                </div>
+                <div class="date">May 2021 – May 2023</div>
+            </div>
+            <ul>
+                [cite_start]<li>Owned the digital onboarding and contribution experience for individual investors and small-business clients[cite: 26].</li>
+                [cite_start]<li>Led migration of legacy onboarding workflows to Azure cloud infrastructure, improving scalability[cite: 27].</li>
+                [cite_start]<li>Improved prospect-to-client conversion by 9% through simplified account setup flows[cite: 28].</li>
+                [cite_start]<li>Collaborated closely with engineering, UX, marketing, and operations to deliver features on time[cite: 31].</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Senior Software Development</div>
+                    <div class="company">TriNet</div>
+                </div>
+                <div class="date">Jan 2017 – Mar 2021</div>
+            </div>
+            <ul>
+                [cite_start]<li>Developed B2B payroll, actionable insights, and compliance workflows, owning requirements definition[cite: 34].</li>
+                [cite_start]<li>Improved product stability by 10% by strengthening acceptance criteria and validation logic[cite: 35].</li>
+                [cite_start]<li>Partnered with legal, risk, and compliance teams to ensure secure delivery of financial products[cite: 36].</li>
+                [cite_start]<li>Contributed to GTM initiatives that reduced client turnaround time by 5%[cite: 37].</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <div class="job-title">Previous Experience</div>
+                    <div class="company">Oracle & Experian</div>
+                </div>
+                <div class="date">2009 – 2017</div>
+            </div>
+            <ul>
+                [cite_start]<li><strong>Oracle:</strong> Redesigned retail and e-commerce financial workflows, increasing NPS and supporting high-volume transactions[cite: 42, 45].</li>
+                [cite_start]<li><strong>Experian:</strong> Supported credit monitoring products through API integrations and A/B testing[cite: 49, 50].</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="think-tank">
+        <h2>Think Tank: Innovation in Action</h2>
+        
+        <div class="project-highlight">
+            <h3>Transforming the Traveler Experience with Next-Gen AI</h3>
+            [cite_start]<p><strong>Concept:</strong> Moving from fragmented journeys to proactive, personalized travel assistance using Conversational AI[cite: 60].</p>
+            
+            <h4>The Problem</h4>
+            [cite_start]<p>Travelers face fragmented information across apps, time-consuming planning, and high stress during disruptions[cite: 63, 64, 65]. [cite_start]They need real-time, seamless assistance, not just more tools[cite: 76].</p>
+
+            <h4>The AI Solution</h4>
+            [cite_start]<p>A single conversational layer across the entire journey that understands context, anticipates needs, and takes action[cite: 92, 94].</p>
+            
+            <div class="stat-grid">
+                <div class="stat-box">
+                    <strong>Pre-Trip</strong>
+                    [cite_start]Planning, booking, and personalized recommendations[cite: 86].
+                </div>
+                <div class="stat-box">
+                    <strong>During Trip</strong>
+                    [cite_start]Real-time flight status, gate changes, and instant rebooking[cite: 87].
+                </div>
+                <div class="stat-box">
+                    <strong>Post-Trip</strong>
+                    [cite_start]Feedback, claims, and loyalty rewards integration[cite: 88].
+                </div>
+            </div>
+
+            <h4>Business Impact</h4>
+            <p>By shifting from reactive to proactive support, businesses can achieve:</p>
+            <ul>
+                [cite_start]<li><strong>Customer Metrics:</strong> Improved CSAT/NPS and higher adoption of self-service[cite: 117, 119].</li>
+                [cite_start]<li><strong>Operational Metrics:</strong> Lower call-center volume and faster disruption handling[cite: 121, 122].</li>
+            </ul>
+
+            <h4>Future Vision</h4>
+            [cite_start]<p>The roadmap includes deeper personalization using loyalty data and proactive journey orchestration where the AI anticipates issues before they impact the traveler[cite: 133, 137].</p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2026 Swetta Bhaskar. All Rights Reserved.</p>
+        <p>Austin, TX | <a href="https://linkedin.com/in/swettabhaskar" style="color: white;">Connect on LinkedIn</a></p>
+    </footer>
+
+</body>
+</html>
